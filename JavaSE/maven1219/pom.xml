@@ -1,0 +1,49 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <groupId>com.yjxxt</groupId>
+  <artifactId>maven1219</artifactId>
+  <version>1.0-SNAPSHOT</version>
+  <packaging>pom</packaging>
+
+  <name>maven1219</name>
+  <url>http://maven.apache.org</url>
+    <modules>
+        <module>maven_son01</module>
+      <module>maven_son02</module>
+      <module>maven_common</module>
+    </modules>
+
+    <!--  属性集配置 主要是设置编码，JDK版本，统一版本号-->
+  <properties>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <spring.version>5.0.5.RELEASE</spring.version>
+  </properties>
+
+
+<!-- dependencyManagement 依赖管理  规定子模块只能用哪些依赖，只能用该依赖的哪些版本-->
+  <dependencyManagement>
+    <dependencies>
+      <dependency>
+        <groupId>mysql</groupId>
+        <artifactId>mysql-connector-java</artifactId>
+        <version>8.0.33</version>
+      </dependency>
+    </dependencies>
+  </dependencyManagement>
+
+
+<!--  独立存在的dependencies标签内才能够配置依赖-->
+  <dependencies>
+    <!-- Source: https://mvnrepository.com/artifact/org.mybatis/mybatis -->
+    <dependency>
+      <groupId>org.mybatis</groupId>
+      <artifactId>mybatis</artifactId>
+      <version>3.4.6</version>
+    </dependency>
+
+  </dependencies>
+
+
+</project>

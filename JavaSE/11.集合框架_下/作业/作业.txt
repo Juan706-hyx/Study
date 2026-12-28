@@ -1,0 +1,25 @@
+1.统计单词出现次数
+//描述：给定一个字符串数组，统计每个单词出现的次数，并将结果存储在Map中。
+//输入：String[] words = {"apple", "banana", "apple", "orange", "banana", "apple"};
+//输出：Map<String, Integer>，其中包含：apple=3, banana=2, orange=1
+
+2.在List中插入十条Dog（属性：名字、性别、年龄、颜色；行为：run()）对象,要求当狗的名字重复时集合中只有一条Dog的记录
+
+3.// 题目：设计一个商品库存管理系统
+class Product {
+    String id;
+    String name;
+    double price;
+    int stock
+}
+// 要求使用Map实现：
+// 1. 根据ID快速查找商品
+// 2. 根据ID更新对应商品的库存
+// 2. 找出库存不足（少于10件）的商品
+
+4、创建一个学生成绩管理系统
+// key: 学生姓名, value: 成绩列表
+Map<String, List<Integer>> studentGrades = new HashMap<>();
+//要求：
+// 添加方法：添加学生成绩
+// 添加方法：计算每个学生的平均分

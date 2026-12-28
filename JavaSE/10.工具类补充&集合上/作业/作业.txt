@@ -1,0 +1,66 @@
+1.由控制台按照固定格式输入学生信息，包括学号，姓名，年龄信息，当输入的内容为exit退出；将输入的学生信息分别封装到一个Student对象中，再将每个Student对象加入到一个集合中；最后遍历集合，
+推荐步骤：
+a)创建Student类，
+b)通过控制台输入多个不同Student信息。格式规定为：编号#姓名#年龄
+c)取出字符串中相应信息放入Student对象，并将Student加入到集合中
+d)遍历集合的过程中将学生的信息输出到控制台
+
+2、实现一个购物车系统
+/**
+ * 要求：
+ * 1. 商品类：商品ID、名称、价格、库存
+ * 2. 购物车项：商品、数量
+ * 3. 购物车：能够添加商品、删除商品、修改数量、清空购物车、计算总价
+ * 4. 添加商品时要检查库存
+ */
+class Product {
+    private String id;
+    private String name;
+    private double price;
+    private int stock;
+    // 构造方法、getter、setter
+}
+
+class CartItem {
+    private Product product;
+    private int quantity;
+    // 构造方法、getter、setter
+}
+
+public class ShoppingCart {
+    private List<CartItem> items;
+    
+    public boolean addProduct(Product product, int quantity) {
+        // 实现添加商品，检查库存
+        return false;
+    }
+    
+    public boolean removeProduct(String productId) {
+        // 实现删除商品
+        return false;
+    }
+    
+    public boolean updateQuantity(String productId, int newQuantity) {
+        // 实现修改数量
+        return false;
+    }
+    
+    public double calculateTotal() {
+        // 计算总价
+        return 0.0;
+    }
+    
+    public void clear() {
+        // 清空购物车
+    }
+    
+    public void displayCart() {
+        // 显示购物车内容
+    }
+}
+
+
+
+
+
+

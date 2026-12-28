@@ -1,0 +1,45 @@
+#家庭成员表
+INSERT into tb_users (userid, uname, upart, ubirth, upassword, ucompany, uremark) VALUES (1, '梁山伯', '户主', '1963-3-1', 'zyt', '', '很爱祝英台');
+INSERT into tb_users (userid, uname, upart, ubirth, upassword, ucompany, uremark) VALUES (2, '祝英台', '老婆', '1968-9-1', 'lsb', '', NULL);
+INSERT into tb_users (userid, uname, upart, ubirth, upassword, ucompany, uremark) VALUES (3, '梁小山', '儿子', '1990-1-1', 'aaa', '', NULL);
+INSERT into tb_users (userid, uname, upart, ubirth, upassword, ucompany, uremark) VALUES (4, '梁小伯', '女儿', '1982-12-1', 'bbb', '', NULL);
+INSERT into tb_users (userid, uname, upart, ubirth, upassword, ucompany, uremark) VALUES (5, '梁爸爸', '爸爸', '1930-2-2', 'fff', '', NULL);
+
+#收入支出项目表
+INSERT into tb_inoutfield (xid, xname, xtype) VALUES (1, '工资', '收入');
+INSERT into tb_inoutfield (xid, xname, xtype) VALUES (2, '奖金', '收入');
+INSERT into tb_inoutfield (xid, xname, xtype) VALUES (3, '分红', '收入');
+INSERT into tb_inoutfield (xid, xname, xtype) VALUES (4, '送礼', '支出');
+INSERT into tb_inoutfield (xid, xname, xtype) VALUES (5, '坐车', '支出');
+INSERT into tb_inoutfield (xid, xname, xtype) VALUES (6, '伙食', '支出');
+INSERT into tb_inoutfield (xid, xname, xtype) VALUES (7, '电话费', '支出');
+INSERT into tb_inoutfield (xid, xname, xtype) VALUES (9, '穿衣', '支出');
+INSERT into tb_inoutfield (xid, xname, xtype) VALUES (10, '旅游', '支出');
+
+#日常收支表
+INSERT into tb_inoutInfo (rid, userid, xid, rmoney, rdate, rmenu) VALUES (1, 1, 1, 5000, '2007-2-15', '');
+INSERT into tb_inoutInfo (rid, userid, xid, rmoney, rdate, rmenu) VALUES (2, 1, 1, 5000, '2007-3-15', '');
+INSERT into tb_inoutInfo (rid, userid, xid, rmoney, rdate, rmenu) VALUES (3, 1, 1, 5000, '2007-4-15', '');
+INSERT into tb_inoutInfo (rid, userid, xid, rmoney, rdate, rmenu) VALUES (4, 1, 1, 5000, '2007-5-15', '');
+INSERT into tb_inoutInfo (rid, userid, xid, rmoney, rdate, rmenu) VALUES (5, 1, 2, 3000, '2007-2-22', '');
+INSERT into tb_inoutInfo (rid, userid, xid, rmoney, rdate, rmenu) VALUES (6, 1, 2, 2000, '2007-3-22', '');
+INSERT into tb_inoutInfo (rid, userid, xid, rmoney, rdate, rmenu) VALUES (7, 1, 2, 4200, '2007-4-22', '');
+INSERT into tb_inoutInfo (rid, userid, xid, rmoney, rdate, rmenu) VALUES (8, 2, 1, 3500, '2007-2-15', '');
+INSERT into tb_inoutInfo (rid, userid, xid, rmoney, rdate, rmenu) VALUES (9, 2, 1, 3500, '2007-3-15', '');
+INSERT into tb_inoutInfo (rid, userid, xid, rmoney, rdate, rmenu) VALUES (10, 2, 1, 3500, '2007-4-15', '');
+INSERT into tb_inoutInfo (rid, userid, xid, rmoney, rdate, rmenu) VALUES (11, 2, 2, 3000, '2007-4-10', '');
+INSERT into tb_inoutInfo (rid, userid, xid, rmoney, rdate, rmenu) VALUES (12, 4, 1, 8000, '2007-3-15', NULL);
+INSERT into tb_inoutInfo (rid, userid, xid, rmoney, rdate, rmenu) VALUES (13, 4, 1, 8000, '2007-2-15', NULL);
+INSERT into tb_inoutInfo (rid, userid, xid, rmoney, rdate, rmenu) VALUES (14, 5, 2, 10000, '2007-5-1', NULL);
+INSERT into tb_inoutInfo (rid, userid, xid, rmoney, rdate, rmenu) VALUES (15, 1, 7, -300, '2007-3-1', NULL);
+INSERT into tb_inoutInfo (rid, userid, xid, rmoney, rdate, rmenu) VALUES (16, 1, 5, -50, '2007-3-15', '充乘车卡');
+INSERT into tb_inoutInfo (rid, userid, xid, rmoney, rdate, rmenu) VALUES (17, 2, 4, -200, '2007-1-1', '刘德华结婚');
+INSERT into tb_inoutInfo (rid, userid, xid, rmoney, rdate, rmenu) VALUES (18, 2, 9, -100, '2007-3-1', '为儿子买衬衫');
+INSERT into tb_inoutInfo (rid, userid, xid, rmoney, rdate, rmenu) VALUES (19, 2, 6, -500, '2007-2-1', NULL);
+INSERT into tb_inoutInfo (rid, userid, xid, rmoney, rdate, rmenu) VALUES (20, 2, 6, -500, '2007-3-1', NULL);
+INSERT into tb_inoutInfo (rid, userid, xid, rmoney, rdate, rmenu) VALUES (21, 2, 6, -500, '2007-4-1', NULL);
+INSERT into tb_inoutInfo (rid, userid, xid, rmoney, rdate, rmenu) VALUES (22, 5, 10, -2000, '2007-5-1', '去张家界玩');
+INSERT into tb_inoutInfo (rid, userid, xid, rmoney, rdate, rmenu) VALUES (24, 2, 9, -500, '2007-4-5', '换季狂购');
+
+
+

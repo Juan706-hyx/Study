@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<!--namespace:指定当前Mapper.xml文件对应的Mapper接口  完成映射文件与映射接口的绑定-->
+<mapper namespace="com.yjxxt.mapper.EmpMapper">
+
+<!--  id用来绑定方法名   resultType表示方法的返回值类型  -->
+    <select id="selectAll" resultType="com.yjxxt.domain.Emp">
+<!--这里写具体的SQL语句-->
+        select empno,ename,job,hiredate,sal ,deptno from emp
+    </select>
+
+<!--    提示 只有一个参数的情况下不用声明参数类型-->
+    <select id="queryEmpByEmpno" resultType="com.yjxxt.domain.Emp" parameterType="int">
+        select empno,ename,job,hiredate,sal ,deptno from emp where empno = #{empno1}
+    </select>
+
+    <select id="queryEmpsByJobAndSal" resultType="com.yjxxt.domain.Emp"
+</mapper>

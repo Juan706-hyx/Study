@@ -1,0 +1,40 @@
+1.编写应用程序，创建类的对象，分别设置圆的半径、圆柱体的高，计算并分别显示圆半径、圆面积、圆周长，圆柱体的体积。
+提示:
+（1）编写一个圆类Circle，该类拥有：
+      1)一个成员变量，radius（私有，浮点型）;//存放圆的半径；
+      2)两个构造方法：
+            Circle（）                   //将半径设为0
+            Circle（double  r ）    //创建Circle对象时将半径初始化为r
+     3)三个成员方法：
+             double getArea（）          //获取圆的面积
+             double getPerimeter（）  //获取圆的周长
+             void show（）                 //将圆的半径、周长、面积输出到屏幕
+  （2）编写一个圆柱体类Cylinder，它继承于上面的Circle类。还拥有：
+        1)一个成员变量，double hight  （私有，浮点型）;  //圆柱体的高；
+        2)构造方法
+            Cylinder（double r,double h）  //创建Cylinder对象时将半径初始化为r,高度初始化为h    
+        3)成员方法
+             double getVolume（）            //获取圆柱体的体积
+             void showVolume（）             //将圆柱体的体积输出到屏幕
+
+2、创建一个父类 Vehicle（交通工具），包含以下属性和方法：
+	属性：brand（品牌），color（颜色）
+	构造方法：带参数的构造方法初始化品牌和颜色
+	方法：displayInfo() 显示车辆基本信息
+	方法：startEngine() 启动引擎
+     创建子类 Car（汽车）继承 Vehicle，添加以下内容：
+	新增属性：doors（车门数量）
+	构造方法：调用父类的set方法设置属性值，并初始化自己的属性
+	新增方法：openSunroof() 打开天窗
+
+3、设计一个银行利息计算系统，包含一个父类Bank和三个具体子类ICBCBank、CCBBank、ABCBank。每个银行都有不同的存款利率，要求计算小明在不同银行存10000，存2年后的利息总和。
+	Bank类
+		属性：银行名称(bankName)、年利率(annualRate)
+		方法：calculateInterest(double amount, int years){}; 提示：利息计算公式：利息 = 本金 * 年利率 * 年数
+	子类实现
+		ICBCBank：年利率为1.65%
+		CCBBank：年利率为1.70%
+		ABCBank：年利率为1.60%
+	Person类
+		属性：姓名(name)、存款金额(totalAmount)
+		方法：double deposit(Bank bank, double amount, int years) 在银行存款，返回值为本金+利息
