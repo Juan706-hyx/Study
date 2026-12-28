@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>类型转换</title>
+	</head>
+	<body>
+		<script type="text/javascript">
+			/* parseInt */
+			console.log(parseInt("123abc")); //123
+			console.log(parseInt("123.45")); //123
+			console.log(parseInt("abc"));  //NaN
+			
+			/* parseFloat */
+			console.log(parseFloat("123abc")); //123
+			console.log(parseFloat("123.45")); //123.45
+			console.log(parseFloat("abc")); //NaN
+			console.log(parseFloat("12.34.56")); //12.34
+			
+			console.log("======================");
+			
+			/* 显式转换 */
+			//toString
+			var data = 10;
+			console.log(data);
+			console.log(data.toString());
+			var data1 = null;
+			// console.log(data1.toString());
+			
+			//toFixed
+			var data2 = 1.4;
+			console.log(data2.toFixed(0));
+			var data3 = 1.46;
+			console.log(data3.toFixed(1));
+			
+			console.log("======================");
+			
+			//Number
+			console.log(Number("5.5"));
+			console.log(Number("56"));
+			console.log(Number("5.6.7"));
+			
+			//将任意值转换成字符串，包括null和Undefined
+			var qq = null;
+			console.log(String(qq));
+			var flag = true;
+			console.log(flag + "");
+		</script>
+	</body>
+</html>

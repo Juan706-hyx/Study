@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>数据</title>
+	</head>
+	<body>
+	</body>
+	<script type="text/javascript">
+		/* 数组的定义 */
+		// 隐式创建
+		var arr = [];
+		console.log(arr);
+		var arr2 = [1,'a',true];
+		console.log(arr2);
+		
+		// 直接实例化
+		var arr3 = new Array(1,2,3);
+		console.log(arr3);
+		
+		// 创建数组并指定长度
+		var arr4 = new Array(5);
+		console.log(arr4);
+		
+		/* 基本操作 */
+		
+		// 获取数组的长度
+		console.log(arr2.length);
+		// 设置数组的长度
+		arr2.length = 5;
+		console.log(arr2);
+		
+		// 获取数组的元素
+		console.log(arr2[0]);
+		console.log(arr2[10]);
+		// 设置元素
+		arr2[4] = 'zhangsan';
+		console.log(arr2);
+		// 设置属性
+		arr2['uname'] = "admin";
+		console.log(arr2);
+		
+		console.log("=========");
+		
+		/* 数组的遍历 */
+		// 普通的for循环遍历
+		for (var i = 0; i < arr2.length; i++) {
+			console.log(arr2[i]);
+		}
+		
+		console.log("==========");
+		// for... in 
+		for(var index in arr2) {
+			console.log(index);
+			console.log(arr2[index]);
+			console.log("-------");
+		}
+		console.log("=========");
+		// forEach
+		arr2.forEach(function(element,index){
+			console.log(element);
+			console.log(index);
+			console.log("-------");
+		})
+
+	</script>
+</html>

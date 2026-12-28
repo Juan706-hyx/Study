@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>数据类型</title>
+	</head>
+	<body>
+	</body>
+	<script type="text/javascript">
+		/* Undefined */
+		//声明但未赋值
+		var str;
+		console.log(str);
+		
+		//未提供实参给函数
+		function test(str){  //有形参
+			console.log(str);
+		}
+		//调用方法
+		test();  //未提供实参
+		
+		//函数无返回值
+		var t = test(1);
+		console.log(t);
+		
+		
+		/* null */
+		var a = 1;
+		var b = true;
+		console.log(typeof a);
+		console.log(typeof b);
+		
+		//注意1
+		var c = null;
+		console.log(null);
+		console.log(typeof null);
+		
+		//注意2
+		var d;
+		console.log(d);
+		console.log(c == d);
+		
+		
+		/* 数值型 */
+		console.log(1 == 1.0);
+		console.log(1 + 1.0);
+		var s = 1.0;
+		console.log(s);
+	</script>
+</html>
