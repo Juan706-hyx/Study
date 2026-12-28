@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>盒子模型边框border</title>
+		<style type="text/css">
+			#div1{
+				border: 1px #FA8072 solid;
+			}
+			
+			#div2 {
+				border-style: dashed;
+				border-color: #DA70D6;
+				border-width:1px ;
+			}
+			
+			#div3 {
+				border-style: solid dashed dotted double;
+				border-color: #00FFFF #FA8072;
+				border-width:1px;
+			}
+			
+			table {
+				border-collapse: collapse;
+			}
+		</style>
+	</head>
+	<body>
+		<div id="div1">
+			这是一段文本
+			</div>
+		<hr />
+		<div id="div2">
+			这是一段文本
+		</div>
+		
+		<hr />
+		<div id="div3">
+			这是一段文本
+		</div>
+		
+		<hr >
+		
+		<table border="1" >
+			<tr><th>Header</th><th>body</th></tr>
+			<tr><td>Data</td><td>Data</td></tr>
+		</table>
+	</body>
+</html>

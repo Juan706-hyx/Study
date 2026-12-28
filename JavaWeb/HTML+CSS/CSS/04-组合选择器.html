@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>组合选择器</title>
+		 <style type="text/css">
+			/* 后代选择器 */
+			.food li {
+				border: 1px solid orchid;
+			}
+			
+			/* 子代选择器*/
+			.food > li {
+				border: 1px solid orchid;
+			}
+			
+			/* 相邻兄弟选择器*/
+			#d + div {
+				color: #FF0000;
+			}
+			
+			/* 普通兄弟选择器*/
+			#t ~ li {
+				color: blue;
+			}
+			
+		 </style>
+	</head>
+<body>
+	<h3>食物</h3>
+	<ul class="food">
+		<li>水果
+			<ul>
+				<li>香蕉</li>
+				<li>苹果</li>
+				<li>梨</li>
+			</ul>
+		</li>
+		<li>蔬菜
+			<ul>
+				<li>白菜</li>
+				<li>油菜</li>
+				<li>卷心菜</li>
+			</ul>
+		</li>
+	</ul>
+	
+	<div id="d">
+		相邻兄弟选择器1
+		<ul>
+			<li>开心麻花</li>
+			<li>贾玲</li>
+			<li>宋小宝</li>
+		</ul>
+	</div>
+	<div>
+		相邻兄弟选择器2
+	</div>
+	<div>
+		相邻兄弟选择器3
+	</div>
+	<p>相邻兄弟选择器4</p>
+	
+	<div>
+		普通兄弟选择器1
+		<ul>
+			<li>zhangsan</li>
+			<li id="t">开心麻花</li>
+			<li>贾玲</li>
+			<li>宋小宝</li>
+			<li>沈腾</li>
+			<li>王宁</li>
+		</ul>
+	</div>
+	</body>
+</html>
