@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>获取多选按钮</title>
+	</head>
+	<body>
+		<input type="checkbox" name="hobby" value="sing" />  唱歌
+		<input type="checkbox" name="hobby" value="dance" />  跳舞
+		<input type="checkbox" name="hobby" value="rap" />  说唱
+		<button type="button" onclick="getCheckbox()">获取</button>
+	</body>
+	 <script type="text/javascript">
+	 	function getCheckbox(){
+			var checkboxs = document.getElementsByName("hobby");
+			var str = '';
+			for(var i = 0; i < checkboxs.length; i++){
+				if (checkboxs[i].checked) {
+					str += checkboxs[i].value + ",";
+				}
+			}
+			str = str.substring(0,str.length-1);
+			console.log(str);
+		}
+	 </script>
+</html>

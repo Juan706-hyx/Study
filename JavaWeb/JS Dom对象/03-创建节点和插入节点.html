@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title></title>
+	</head>
+	<body>
+		<button onclick="addPara();">添加段落</button>
+		<button onclick="addImg();">添加图片</button>
+		<button onclick="addTxt();">添加文本框</button>
+		<button onclick="addOptions()">添加选项</button>
+		<select name="music">
+			<option value="-1">你心内的一首歌</option>
+			<option value="0">南山南</option>
+			<option value="1">喜欢你</option>
+		</select>
+		<hr />
+		<div id = "container">
+		</div>
+	</body>
+	<script type="text/javascript">
+	function addPara(){
+		var div = document.getElementById("container");
+		var p = "<p>这是文本</p>";
+		div.innerHTML += p;
+	}
+	function addImg(){
+		var div = document.getElementById("container");
+		var img = "<img src='img/img1.jpg' />";
+		div.innerHTML += img;
+	}
+	function addTxt(){
+		var div = document.getElementById("container");
+		var inp = "<input type='text' value='hello' />";
+		div.innerHTML += inp;
+	}
+	function addOptions(){
+		var music = document.getElementsByName("music")[0];
+		var opt = '<option value="2">千里之外</option>';
+		music.innerHTML += opt;
+	}
+	</script>
+</html>

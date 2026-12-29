@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>获取节点</title>
+	</head>
+	<body>
+			<p id="p1" class="para">这是一个段落<span>文本</span></p>
+		 	<p id="p1" class="para">这又是一个段落</p>
+		 	<input type="text" name="txt" />
+		 	<input type="checkbox" name="hobby" value="游泳" />游泳
+		 	<input type="checkbox" name="hobby" value="篮球" />篮球
+		 	<input type="checkbox" name="hobby" value="足球" />足球
+		 	<hr />
+		 	<a href="javascript:void(0)" onclick="testById()">按照id获取</a>
+		 	<a href="javascript:void(0)" onclick="testByName()">按照name获取</a>
+		 	<a href="javascript:void(0)" onclick="testByTagName()">按照标签名获取</a>
+		 	<a href="javascript:void(0);" onclick="testByClass();">按照class获取</a>
+	</body>
+	<script type="text/javascript">
+		function testById(){
+			var p = document.getElementById("p1");
+			console.log(p);
+		}
+		function testByName(){
+			var hobbys = document.getElementsByName("hobby");
+			console.log(hobbys[0]);
+		}
+		function testByTagName() {
+			var inputs = document.getElementsByTagName("input");
+			console.log(inputs);
+			for(var i = 0; i < inputs.length; i++){
+				console.log(inputs[i].type);
+				console.log(inputs[i].value);
+				if (inputs[i].type == "checkbox") {
+					console.log(inputs[i].checked);
+				}
+			}
+		}
+		function testByClass(){
+			var clas = document.getElementsByClassName("para");
+			console.log(clas.length);
+		}
+	</script>
+</html>

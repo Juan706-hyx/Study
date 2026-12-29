@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>间接查找节点</title>
+	</head>
+	<body>
+		<ul>
+			<li id="red">红色</li><li>绿色</li>
+		</ul>
+	</body>
+	 <script type="text/javascript">
+		var ul = document.getElementsByTagName("ul")[0];
+		console.log(ul.childNodes);
+		console.log(ul.children);
+		console.log(ul.firstChild);
+		console.log(ul.firstElementChild);
+		console.log(ul.lastChild);
+		console.log(ul.lastElementChild);
+		console.log(document.getElementById("red").nextSibling);
+		console.log(document.getElementById("red").nextElementSibling);
+		console.log(document.getElementById("red").previousSibling);
+		console.log(document.getElementById("red").previousElementSibling);
+		console.log(ul.parentNode);
+		console.log(ul.parentElement);
+	 </script>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>获取表单</title>
+	</head>
+	<body>
+		<form id="form1" name="form1" method="get" action="">
+		</form>
+		<form id="form2" name="form2" method="get" action="">
+		</form>
+	</body>
+	 <script type="text/javascript">
+		var form1 = document.form1;
+		console.log(form1);
+		var form2 = document.getElementById("form2");
+		console.log(form2);
+		var forms = document.forms;
+		console.log(forms);
+		var form3 = forms['form1'];
+		console.log(form3);
+		var form4 = forms[0];
+		console.log(form4);
+	 </script>
+</html>
