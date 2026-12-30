@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>操作元素的样式</title>
+        <style type="text/css">
+            div{
+                padding: 8px;
+                width: 180px;
+            }
+            .blue{
+                background: blue;
+            }
+            .larger{
+                font-size: 30px;
+            }
+            .pink{
+                background: pink;
+            }
+            .green {
+                background : green;
+            }
+        </style>
+    </head>
+    <body>
+        <h3>css()方法设置元素样式</h3>
+        <div id="conBlue" class="blue larger">天蓝色</div>
+        <div id="conRed">大红色</div>
+        <div id="remove" class="blue larger">天蓝色</div>
+    </body>
+    <script src="js/jquery-4.1.0.js" type="text/javascript" charset="utf-8"></script>
+    <script type="text/javascript">
+        var cla = $("#conBlue").attr("class");
+        console.log(cla);
+        $("#conBlue").attr("class","green");
+        $("#conBlue").addClass("larger");
+        $("#conBlue").addClass("pink");
+        $("#conRed").css("font-size","40px");
+        $("#conRed").css({"font-family":"楷体","color":"green"});
+        $("#remove").removeClass("larger");
+    </script>
+</html>

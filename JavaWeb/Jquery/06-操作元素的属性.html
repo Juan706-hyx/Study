@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>操作元素的属性</title>
+    </head>
+    <body>
+        <input type="checkbox" name="ch" checked="checked" id="aa" abc="aabbcc"/>	aa
+        <input type="checkbox" name="ch" id="bb" />	bb
+    </body>
+    <script src="js/jquery-4.1.0.js" type="text/javascript" charset="utf-8"></script>
+    <script type="text/javascript">
+        var name = $("#aa").attr("name");
+        console.log(name);
+        var name2 = $("#aa").prop("name");
+        console.log(name2);
+        var ck1 = $("#aa").attr("checked");
+        var ck2 = $("#aa").prop("checked");
+        console.log(ck1);
+        console.log(ck2);
+        var ck3 = $("#bb").attr("checked");
+        var ck4 = $("#bb").prop("checked");
+        console.log(ck3);
+        console.log(ck4);
+        var abc1 = $("#aa").attr("abc");
+        var abc2 = $("#aa").prop("abc");
+        console.log(abc1);
+        console.log(abc2);
+        $("#aa").attr("value","1");
+        $("#bb").prop("value","2");
+        $("#bb").attr("checked","checked");
+        $("#bb").prop("checked",false);
+        $("#aa").attr("uname","admin");
+        $("#aa").prop("uage",18);
+        $("#aa").removeAttr("checked")
+    </script>
+</html>

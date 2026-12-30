@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>$.get和$.post</title>
+    </head>
+    <body>
+    </body>
+    <script src="js/jquery-4.1.0.js" type="text/javascript" charset="utf-8"></script>
+    <script type="text/javascript">
+        $.get("js/data.json",{},function(data){
+            console.log(data);
+        });
+        $.post("js/data.json",{},function(data){
+            console.log(data);
+        });
+    </script>
+</html>

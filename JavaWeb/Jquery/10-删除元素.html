@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>删除元素</title>
+        <style type="text/css">
+            span{
+                color: white;
+                padding: 8px;
+                margin: 5px;
+                float: left;
+            }
+            .green{
+                background-color: green;
+            }
+            .blue{
+                background-color: blue;
+            }
+        </style>
+    </head>
+    <body>
+        <h3>删除元素</h3>
+        <span class="green">jquery<a>删除</a></span>
+        <span class="blue">javase</span>
+        <span class="green">http协议</span>
+        <span class="blue">servlet</span>
+    </body>
+    <script src="js/jquery-4.1.0.js" type="text/javascript" charset="utf-8"></script>
+    <script type="text/javascript">
+        $(".green").remove();
+        $(".blue").empty();
+    </script>
+</html>

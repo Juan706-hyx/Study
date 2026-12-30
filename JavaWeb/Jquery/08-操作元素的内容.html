@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>操作元素的内容</title>
+    </head>
+    <body>
+        <h3><span>html()和text()方法设置元素内容</span></h3>
+        <div id="html"></div>
+        <div id="html2"></div>
+        <div id="text">北京</div>
+        <div id="text2"><h2>北京</h2></div>
+        <input type="text" name="uname" id="op" value="oop" />
+    </body>
+    <script src="js/jquery-4.1.0.js" type="text/javascript" charset="utf-8"></script>
+    <script type="text/javascript">
+        $("#html").html("<h2>上海</h2>");
+        $("#html2").html("上海");
+        var html = $("#html").html();
+        var html2 = $("#html2").html();
+        console.log(html);
+        console.log(html2);
+        var txt = $("#text").text();
+        var txt2 = $("#text2").text();
+        console.log(txt);
+        console.log(txt2);
+        var val = $("#op").val();
+        console.log(val);
+        $("#op").val("今天天气不错");
+    </script>
+</html>

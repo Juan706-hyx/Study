@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Dom对象 与 Jquery包装集对象</title>
+    </head>
+    <body>
+        <div id="mydiv">文本</div>
+    </body>
+    <script src="js/jquery-4.1.0.js" type="text/javascript" charset="utf-8"></script>
+    <script type="text/javascript">
+        var divDom = document.getElementById("mydiv");
+        console.log(divDom);
+        var divsDom = document.getElementsByTagName("div");
+        console.log(divsDom);
+        var spanDom = document.getElementsByTagName("span");
+        console.log(spanDom);
+        var spanDom2 = document.getElementById("myspan");
+        console.log(spanDom2);
+        console.log("==========");
+        var divJquery = $("#mydiv");
+        console.log(divJquery);
+        var spanJquery = $("#myspan");
+        console.log(spanJquery);
+        console.log("========");
+        var divDomToJquery = $(divDom);
+        console.log(divDomToJquery);
+        var divJqueryToDom = divJquery[0];
+        console.log(divJqueryToDom);
+    </script>
+</html>

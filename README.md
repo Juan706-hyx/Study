@@ -7,7 +7,7 @@
 - **JavaSE**：Java 基础语法、面向对象、常用工具类、集合、IO 流、多线程、Lambda 表达式与函数式编程、反射与注解
 - **数据库**：MySQL 入门、子查询与 SQL 练习
 - **持久层与构建工具**：JDBC、Maven、MyBatis
-- **JavaWeb 前端基础**：HTML、CSS、JavaScript 基础，以及 JavaScript 事件、BOM、DOM、表单操作
+- **JavaWeb 前端基础**：HTML、CSS、JavaScript 基础、事件、BOM、DOM、表单操作，以及 jQuery 与 Ajax
 
 ## 学习内容
 
@@ -38,6 +38,8 @@
 | `JS Bom对象` | 系统对话框、打开/关闭窗口、时间函数、history、location | 示例、`笔记.md`、`JS Bom对象.xmind` |
 | `JS Dom对象` | 节点类型、获取节点、创建/插入/查找/删除节点 | 示例、`笔记.md`、`JS Dom对象.xmind` |
 | `JS表单` | 获取表单及表单元素、单选/多选/下拉选项、提交表单、表单校验 | 示例、`笔记.md`、`JS表单.xmind` |
+| [Jquery](./JavaWeb/Jquery/) | 13 个示例：DOM 与 jQuery 对象、选择器、元素操作、遍历、事件绑定 | [笔记](./JavaWeb/Jquery/笔记.md) · [思维导图](./JavaWeb/Jquery/Jquery.xmind) |
+| [JqueryAjax](./JavaWeb/JqueryAjax/) | 3 个示例：`$.ajax()`、`$.get()` 与 `$.post()`、`$.getJSON()` | [笔记](./JavaWeb/JqueryAjax/笔记.md) · [思维导图](./JavaWeb/JqueryAjax/JqueryAjax.xmind) |
 
 ## 仓库结构
 
@@ -59,7 +61,9 @@ Study/
 │   ├── JS事件/
 │   ├── JS Bom对象/
 │   ├── JS Dom对象/
-│   └── JS表单/
+│   ├── JS表单/
+│   ├── Jquery/
+│   └── JqueryAjax/
 └── README.md
 ```
 
@@ -75,7 +79,7 @@ Study/
 
 ### JavaWeb
 
-- `.html`：对应知识点的示例页面，可直接用浏览器打开预览
+- `.html`：对应知识点的示例页面，按文件名中的编号学习
 - `笔记.md`：该专题的知识点整理
 - `.xmind`：与笔记对应的思维导图，可用 Xmind 打开
 - `img/`、`css/`、`js/`：页面所需的静态资源
@@ -84,7 +88,8 @@ JavaScript 专题的 HTML 文件只保留代码，原注释已整理到对应的
 
 ## 如何使用
 
-- **查看网页示例**：用浏览器打开对应目录下的 `.html` 文件。
+- **查看网页示例**：用浏览器打开编号页面，按 `F12` 查看控制台输出。两个 jQuery 项目均自带 jQuery 4.1.0，无需额外安装。
+- **运行 Ajax 示例**：通过编辑器的本地 HTTP 预览功能打开页面，在开发者工具的“网络”面板查看请求。项目只提供静态数据，测试 `$.post()` 需要支持 POST 的服务端接口。
 - **复习知识点**：阅读各专题的 `笔记.md`，或使用 Xmind 打开对应的 `.xmind` 思维导图。
 - **运行 JavaSE 代码**：使用 IntelliJ IDEA 打开对应的源码目录或工程，Maven、MyBatis 工程可通过 `pom.xml` 导入依赖。
 - **运行数据库示例**：JDBC、MyBatis 示例运行前，需要先准备本地 MySQL 数据库并修改对应的数据库连接配置。
@@ -96,6 +101,8 @@ JavaScript 专题的 HTML 文件只保留代码，原注释已整理到对应的
 - [x] HTML + CSS
 - [x] JavaScript 基础
 - [x] JavaScript 事件、BOM、DOM、表单
+- [x] jQuery 基础：选择器、元素操作与事件绑定
+- [x] jQuery Ajax：请求配置、数据读取与 JSON 解析
 
 后续学习内容会继续补充到本仓库。
 
