@@ -14,18 +14,23 @@
     </body>
     <script src="js/jquery-4.1.0.js" type="text/javascript" charset="utf-8"></script>
     <script type="text/javascript">
+        // html("内容")  设置元素的内容，包含html标签（非表单元素）
         $("#html").html("<h2>上海</h2>");
         $("#html2").html("上海");
+        // html()  获取元素的内容，包含html标签（非表单元素）
         var html = $("#html").html();
         var html2 = $("#html2").html();
         console.log(html);
         console.log(html2);
+        // text()  获取元素的纯文本内容，不识别HTML标签（非表单元素）
         var txt = $("#text").text();
         var txt2 = $("#text2").text();
         console.log(txt);
         console.log(txt2);
+        // val()  获取元素的值（表单元素）
         var val = $("#op").val();
         console.log(val);
+        // val("值")  设置元素的值（表单元素）
         $("#op").val("今天天气不错");
     </script>
 </html>

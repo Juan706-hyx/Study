@@ -41,10 +41,13 @@
     </body>
     <script src="js/jquery-4.1.0.js" type="text/javascript" charset="utf-8"></script>
     <script type="text/javascript">
+        // 创建元素
         var p = "<p>这是一个p标签</p>";
         console.log(p);
         console.log($(p));
+        // 创建元素
         var span = "<span>小奶狗</span>";
+        // 得到指定元素，并在元素的内部最前面追加内容
         $(".green").prepend(span);
         var span2 = "<span>小狼狗</span>";
         $(span2).prependTo($(".green"));
@@ -52,7 +55,9 @@
         var span4 = "<span>小奶狗2</span>";
         $(".green").append(span3);
         $(span4).appendTo($(".green"));
+        // 将已存在内容追加到指定元素中
         $(".green").append($(".red"));
+        // 同级追加
         var sp1 = "<span class='pink'>女神</span>";
         var sp2 = "<span class='gray'>歌手</span>";
         $(".blue").before(sp1);

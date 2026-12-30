@@ -25,20 +25,20 @@
 			console.log(data);
 			console.log(data.toString());
 			var data1 = null;
-			// console.log(data1.toString());
+			// console.log(data1.toString()); // Cannot read property 'toString' of null
 			
 			//toFixed
 			var data2 = 1.4;
-			console.log(data2.toFixed(0));
+			console.log(data2.toFixed(0)); // 1
 			var data3 = 1.46;
-			console.log(data3.toFixed(1));
+			console.log(data3.toFixed(1)); // 1.5
 			
 			console.log("======================");
 			
 			//Number
-			console.log(Number("5.5"));
-			console.log(Number("56"));
-			console.log(Number("5.6.7"));
+			console.log(Number("5.5")); // 5.5
+			console.log(Number("56")); // 56
+			console.log(Number("5.6.7")); // NaN
 			
 			//将任意值转换成字符串，包括null和Undefined
 			var qq = null;

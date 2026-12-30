@@ -14,22 +14,27 @@
 		<button type="button" onclick="hello()">定时执行</button>
 	</body>
 	 <script type="text/javascript">
+		// 3秒钟后跳转到百度
 		function toBaidu(){
 			setTimeout(test,3000);
 		}
 		function test(){
+			// 打开百度
 			window.open("http://www.baidu.com");
 		}
 		console.log(new Date().toLocaleTimeString());
 		var id;
 		function init() {
 			var time = new Date().toLocaleTimeString();
+			// 将时间赋值给h2标签
 			document.getElementById("time").innerHTML = time;
+			// 每一秒钟调用一下
 			id = setTimeout(init,1000);
 		}
 		function stop(){
 			clearTimeout(id);
 		}
+		// 定时执行
 		function hello() {
 			setInterval(function(){
 				console.log("你好...");

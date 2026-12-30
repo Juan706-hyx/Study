@@ -10,18 +10,27 @@
 		</ul>
 	</body>
 	 <script type="text/javascript">
+		// 得到ul
 		var ul = document.getElementsByTagName("ul")[0];
+		// childNodes  返回所有子节点，包括文本节点
 		console.log(ul.childNodes);
+		// children  只返回子元素
 		console.log(ul.children);
+		// firstChild  返回元素的第一个子节点
 		console.log(ul.firstChild);
 		console.log(ul.firstElementChild);
+		// lastChild  返回元素的最后一个子节点
 		console.log(ul.lastChild);
 		console.log(ul.lastElementChild);
+		// nextSibling  返回元素的下一个兄弟节点
 		console.log(document.getElementById("red").nextSibling);
 		console.log(document.getElementById("red").nextElementSibling);
+		// previousSibling 返回元素的上一个兄弟节点
 		console.log(document.getElementById("red").previousSibling);
 		console.log(document.getElementById("red").previousElementSibling);
+		// parentNode  返回元素的父节点
 		console.log(ul.parentNode);
+		// parentElement  返回父元素
 		console.log(ul.parentElement);
 	 </script>
 </html>

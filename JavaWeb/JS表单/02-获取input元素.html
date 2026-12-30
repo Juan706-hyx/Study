@@ -15,13 +15,17 @@
 	</body>
 	 <script type="text/javascript">
 	 	function getTxt(){
+			// 1)、通过 id 获取：document.getElementById(元素 id);
 			var uname = document.getElementById("uname").value;
 			console.log(uname);
+			// 2)、通过 form.元素名称获取，元素名称为 name 属性值
 			var myform = document.getElementById("myform");
 			var upwd = myform.upwd.value;
 			console.log(upwd);
+			// 3)、通过 name 获取，索引从 0 开始
 			var uno = document.getElementsByName("uno")[0].value;
 			console.log(uno);
+			// 4)、通过标签名获取，索引从 0 开始
 			var intro = document.getElementsByTagName("textarea")[0].value;
 			console.log(intro);
 		}

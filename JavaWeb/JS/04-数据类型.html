@@ -10,41 +10,41 @@
 		/* Undefined */
 		//声明但未赋值
 		var str;
-		console.log(str);
+		console.log(str); // undefined
 		
 		//未提供实参给函数
 		function test(str){  //有形参
-			console.log(str);
+			console.log(str); // 未传实参时为 undefined
 		}
 		//调用方法
 		test();  //未提供实参
 		
 		//函数无返回值
 		var t = test(1);
-		console.log(t);
+		console.log(t); // undefined
 		
 		
 		/* null */
 		var a = 1;
 		var b = true;
-		console.log(typeof a);
-		console.log(typeof b);
+		console.log(typeof a); // number
+		console.log(typeof b); // boolean
 		
 		//注意1
 		var c = null;
 		console.log(null);
-		console.log(typeof null);
+		console.log(typeof null); // object
 		
 		//注意2
 		var d;
 		console.log(d);
-		console.log(c == d);
+		console.log(c == d); // null 与 undefined 用 == 比较时返回 true
 		
 		
 		/* 数值型 */
-		console.log(1 == 1.0);
-		console.log(1 + 1.0);
+		console.log(1 == 1.0); // true
+		console.log(1 + 1.0); // 2
 		var s = 1.0;
-		console.log(s);
+		console.log(s); // 1.0 输出为 1
 	</script>
 </html>

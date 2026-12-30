@@ -11,11 +11,13 @@
 		</ul>
 	</body>
 	 <script type="text/javascript">
+		// write()  将任意的字符串插入到文档中
 		document.write("<h2>你好</h2>");
 		document.write("<h2>Hello</h2>");
 		var li = document.createElement("li");
 		var txt = document.createTextNode("粉色");
 		li.appendChild(txt);
+		// insertBefore()  向指定的已有的节点之前插入新的节点
 		document.getElementById("red").parentElement.insertBefore(li,document.getElementById("red"))
 	 </script>
 </html>

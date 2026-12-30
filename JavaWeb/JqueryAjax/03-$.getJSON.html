@@ -8,6 +8,7 @@
     </body>
     <script src="js/jquery-4.1.0.js" type="text/javascript" charset="utf-8"></script>
     <script type="text/javascript">
+        // 返回的数据不是有效的 JSON 时，$.getJSON 不会调用成功回调
         $.getJSON("js/data.json",{},function(d){
             console.log(d);
         });

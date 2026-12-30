@@ -19,24 +19,36 @@
 		</div>
 	</body>
 	<script type="text/javascript">
+	// 添加段落
 	function addPara(){
+		// 获取容器
 		var div = document.getElementById("container");
 		var p = "<p>这是文本</p>";
+		// 将p标签设置到div中
 		div.innerHTML += p;
 	}
+	// 添加图片
 	function addImg(){
+		// 获取容器
 		var div = document.getElementById("container");
 		var img = "<img src='img/img1.jpg' />";
+		// 将图片设置到div容器中
 		div.innerHTML += img;
 	}
+	// 添加文本框
 	function addTxt(){
+		// 得到容器元素
 		var div = document.getElementById("container");
 		var inp = "<input type='text' value='hello' />";
+		// 将input元素设置到容器中
 		div.innerHTML += inp;
 	}
+	// 添加下拉选项
 	function addOptions(){
+		// 通过name属性值获取下拉框对象
 		var music = document.getElementsByName("music")[0];
 		var opt = '<option value="2">千里之外</option>';
+		// 给下拉框添加下拉选项
 		music.innerHTML += opt;
 	}
 	</script>

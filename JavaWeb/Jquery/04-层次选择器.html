@@ -29,12 +29,16 @@
     </body>
     <script src="js/jquery-4.1.0.js" type="text/javascript" charset="utf-8"></script>
     <script type="text/javascript">
+        // 后代选择器
         var hd = $("#parent div");
         console.log(hd);
+        // 子代选择器
         var zd = $("#parent > div");
         console.log(zd);
+        // 相邻选择器
         var xl = $("#child + div");
         console.log(xl);
+        // 同辈选择器
         var imgs = $(".gray ~ img");
         console.log(imgs);
     </script>

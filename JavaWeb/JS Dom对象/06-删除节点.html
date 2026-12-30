@@ -10,8 +10,11 @@
 	</body>
 	 <script type="text/javascript">
 	 	function delNode() {
+			// 得到被删除的对象
 			var span = document.getElementById("programmer");
+			// 得到被删除的对象的父元素
 			var parent = span.parentElement;
+			// 删除元素
 			parent.removeChild(span);
 		}
 	 </script>

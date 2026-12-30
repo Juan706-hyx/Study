@@ -11,10 +11,13 @@
 	</body>
 	 <script type="text/javascript">
 	 	function getRadio(){
+			// (1)获取单选按钮组
 			var radios = document.getElementsByName("rad");
+			// (2)遍历每个单选按钮，并查看单选按钮元素的checked属性
 			for (var i = 0; i < radios.length; i++) {
 				console.log(radios[i].checked);
 				if (radios[i].checked) {
+					// 获取值
 					console.log(radios[i].value);
 				}
 			}

@@ -24,15 +24,19 @@
 		</form>
 	</body>
 	<script type="text/javascript">
+		// 通过 id 参数返回 DOM 对象
 		function $(id) {
 			return document.getElementById(id);
 		}
+		// 重置表单
 		function resetForm() {
 			$("myform").reset();
 		}
 		function checkForm() {
+			// 获取用户名
 			var uname = $("uname").value;
 			if (isEmpty(uname)) {
+				// 通过innerHTML赋值
 				$("validate").innerHTML = '用户名不能为空！';
 				return;
 			}
@@ -40,8 +44,10 @@
 				$("validate").innerHTML = '用户名长度在6-12位之间！';
 				return;
 			}
+			// 获取密码
 			var upwd = $("upwd").value;
 			if (isEmpty(upwd)) {
+				// 通过innerHTML赋值
 				$("validate").innerHTML = '密码不能为空！';
 				return;
 			}
@@ -53,33 +59,42 @@
 				$("validate").innerHTML = '密码不能包含用户名！';
 				return;
 			}
+			// 获取年龄
 			var ages = document.getElementsByName("uage");
+			// 获取第二个单选框是否被选中
 			var cked = ages[1].checked;
 			if (!cked) {
 				$("validate").innerHTML = '年龄必须选择你懂得！';
 				return;
 			}
+			// 获取爱好
 			var ufavs = document.getElementsByName("ufav");
 			var favs = '';
+			// 遍历
 			for (var i = 0; i < ufavs.length; i++) {
 				if (ufavs[i].checked){
 					favs += ufavs[i].value + ",";
 				}
 			}
+			// 判断是否选中
 			if (isEmpty(favs)) {
 				$("validate").innerHTML = '必须选择一项爱好！';
 				return;
 			}
 			favs = favs.substring(0,favs.length);
+			// 获取下拉框
 			var city = $("ufrom").value;
 			 if (city == -1){
 				 $("validate").innerHTML = '请选择你的城市！';
 				 return;
 			 }
 			$("validate").innerHTML = '';
+			// 设置表单提交的地址
 			$("myform").action = "http://www.baidu.com";
+			// 提交表单
 			$("myform").submit();
 		}
+		// 判断字符串是否为空
 		function isEmpty(str) {
 			if (str == null || str.trim() == "") {
 				return true;

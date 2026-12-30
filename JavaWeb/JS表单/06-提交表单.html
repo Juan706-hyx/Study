@@ -21,25 +21,37 @@
 		</form>
 	</body>
 	 <script type="text/javascript">
+		// （1）普通按钮的 onclick 事件中调用表单的 submit() 方法
 		function submitForm(){
+			// 获取姓名文本框的值
 			var uname = document.getElementById("uname").value;
 			if (uname == null || uname.trim() == "") {
+				// 结束
 				return;
 			}
+			// 提交表单
 			document.getElementById("myform1").submit();
 		}
+		// （2）在提交按钮的 onclick 事件中返回校验结果
 		function submitForm2(){
+			// 获取姓名文本框的值
 			var uname = document.getElementById("uname2").value;
 			if (uname == null || uname.trim() == "") {
+				// 阻止提交
 				return false;
 			}
+			// 允许提交
 			return true;
 		}
+		// （3）在表单的 onsubmit 事件中返回校验结果
 		function submitForm3(){
+			// 获取姓名文本框的值
 			var uname = document.getElementById("uname3").value;
 			if (uname == null || uname.trim() == "") {
+				// 阻止提交
 				return false;
 			}
+			// 允许提交
 			return true;
 		}
 	 </script>

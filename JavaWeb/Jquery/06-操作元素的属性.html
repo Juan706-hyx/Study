@@ -10,28 +10,36 @@
     </body>
     <script src="js/jquery-4.1.0.js" type="text/javascript" charset="utf-8"></script>
     <script type="text/javascript">
+        // 获取固有属性
         var name = $("#aa").attr("name");
         console.log(name);
         var name2 = $("#aa").prop("name");
         console.log(name2);
-        var ck1 = $("#aa").attr("checked");
-        var ck2 = $("#aa").prop("checked");
+        // 获取 checked 属性（元素已设置该属性）
+        var ck1 = $("#aa").attr("checked"); // checked
+        var ck2 = $("#aa").prop("checked"); // true
         console.log(ck1);
         console.log(ck2);
-        var ck3 = $("#bb").attr("checked");
-        var ck4 = $("#bb").prop("checked");
+        // 获取 checked 属性（元素未设置该属性）
+        var ck3 = $("#bb").attr("checked"); // undefined
+        var ck4 = $("#bb").prop("checked"); // false
         console.log(ck3);
         console.log(ck4);
-        var abc1 = $("#aa").attr("abc");
-        var abc2 = $("#aa").prop("abc");
+        // 获取自定义属性
+        var abc1 = $("#aa").attr("abc"); // aabbcc
+        var abc2 = $("#aa").prop("abc"); // undefined
         console.log(abc1);
         console.log(abc2);
+        // 设置固有属性
         $("#aa").attr("value","1");
         $("#bb").prop("value","2");
+        // 设置 checked 属性
         $("#bb").attr("checked","checked");
         $("#bb").prop("checked",false);
+        // 设置自定义属性
         $("#aa").attr("uname","admin");
         $("#aa").prop("uage",18);
+        // 移除属性
         $("#aa").removeAttr("checked")
     </script>
 </html>

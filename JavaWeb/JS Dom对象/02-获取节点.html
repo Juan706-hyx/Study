@@ -18,25 +18,31 @@
 		 	<a href="javascript:void(0);" onclick="testByClass();">按照class获取</a>
 	</body>
 	<script type="text/javascript">
+		// 按照id获取
 		function testById(){
+			// 如果获取元素时，id有多个，则以第一个为准
 			var p = document.getElementById("p1");
 			console.log(p);
 		}
+		// 按照name获取
 		function testByName(){
 			var hobbys = document.getElementsByName("hobby");
 			console.log(hobbys[0]);
 		}
+		// 按照标签名获取
 		function testByTagName() {
 			var inputs = document.getElementsByTagName("input");
 			console.log(inputs);
+			// 获取元素类型
 			for(var i = 0; i < inputs.length; i++){
-				console.log(inputs[i].type);
-				console.log(inputs[i].value);
+				console.log(inputs[i].type); // input的类型
+				console.log(inputs[i].value); // input的值
 				if (inputs[i].type == "checkbox") {
-					console.log(inputs[i].checked);
+					console.log(inputs[i].checked); // 单选框或复选框是否选中
 				}
 			}
 		}
+		// 按照class获取
 		function testByClass(){
 			var clas = document.getElementsByClassName("para");
 			console.log(clas.length);

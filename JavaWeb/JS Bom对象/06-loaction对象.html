@@ -10,14 +10,18 @@
 		<button type="button" onclick="test2()">reload</button>
 	</body>
 	 <script type="text/javascript">
+		// 获取当前访问的URL
 		var url = window.location.href;
 		console.log(url);
 		function test(){
+			// 设置URL  页面跳转
 			window.location.href = "http://www.baidu.com";
 		}
+		// replace()：用新的文档替换当前文档。(不能后退)
 		function test1(){
 			window.location.replace("01-系统对话框.html");
 		}
+		// reload()：重新加载当前文档。
 		function test2(){
 			window.location.reload();
 		}

@@ -10,33 +10,43 @@
     <script src="js/jquery-4.1.0.js" type="text/javascript" charset="utf-8"></script>
     <script type="text/javascript">
         $.ajax({
-            type:"get",
-            url:"js/data.txt",
-            data:{
-                uname:"zhangsan"
+            type:"get", // 请求方式
+            url:"js/data.txt", // 请求地址
+            data:{ // 请求数据
+                uname:"zhangsan" // 如果没有参数，则不需要设置
             },
-            success:function(data){
-                console.log(data);
+            // 请求成功时调用的函数
+            success:function(data){ // data是形参名，代表的是返回的数据
+                console.log(data); // 字符串
+                // 将字符串转换成json对象
                 var obj = JSON.parse(data);
                 console.log(obj);
             }
         });
+        // 点击按钮，发送ajax请求，将数据显示到页面中
         $("#btn").click(function(){
             $.ajax({
-                type:"get",
-                url:"js/data.txt",
-                data:{
+                type:"get", // 请求方式
+                url:"js/data.txt", // 请求地址
+                data:{ // 请求数据，没有参数时可省略
                 },
-                dataType:"json",
-                success:function(data){
+                dataType:"json", // 预期返回 JSON，jQuery 会自动解析响应数据
+                // 请求成功时调用的函数
+                success:function(data){ // data是形参名，代表的是返回的数据
                     console.log(data);
+                    // 创建ul
                     var ul = $("<ul></ul>");
+                    // 遍历返回的数据数组
                     for(var i = 0; i < data.length; i++) {
+                        // 得到数组中的每一个元素
                         var user = data[i];
+                        // 创建li元素
                         var li = "<li>"+user.userName+"</li>";
+                        // 将li元素设置到ul元素中
                         ul.append(li);
                     }
                     console.log(ul);
+                    // 将ul设置到body标签中
                     $("body").append(ul);
                 }
             });
